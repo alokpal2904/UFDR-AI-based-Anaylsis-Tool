@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UFDR>
+  <Device>
+    <Model>iPhone 12</Model>
+    <Owner>Pooja</Owner>
+    <IMEI>356789012345678</IMEI>
+    <ExtractionDate>2023-03-01T12:00:00</ExtractionDate>
+  </Device>
+
+  <Contacts>
+    <Contact id="1">
+      <Name>John Doe</Name>
+      <Phone>+919876543210</Phone>
+    </Contact>
+    <Contact id="2">
+      <Name>Mary Smith</Name>
+      <Phone>+911234567890</Phone>
+    </Contact>
+  </Contacts>
+
+  <Messages>
+    <Message id="1">
+      <From>+919876543210</From>
+      <To>+911234567890</To>
+      <Timestamp>2023-01-05T10:30:00</Timestamp>
+      <Content>Hello Mary, how are you?</Content>
+      <App>SMS</App>
+    </Message>
+    <Message id="2">
+      <From>+911234567890</From>
+      <To>+919876543210</To>
+      <Timestamp>2023-01-05T10:32:00</Timestamp>
+      <Content>I’m good John! What about you?</Content>
+      <App>SMS</App>
+    </Message>
+    <Message id="3">
+      <From>+919876543210</From>
+      <To>+911234567890</To>
+      <Timestamp>2023-02-10T09:00:00</Timestamp>
+      <Content>Meeting today at 5?</Content>
+      <App>WhatsApp</App>
+    </Message>
+  </Messages>
+
+  <Calls>
+    <Call id="1">
+      <From>+919876543210</From>
+      <To>+911234567890</To>
+      <Timestamp>2023-01-07T14:00:00</Timestamp>
+      <Duration>120</Duration>
+      <Type>Outgoing</Type>
+    </Call>
+    <Call id="2">
+      <From>+911234567890</From>
+      <To>+919876543210</To>
+      <Timestamp>2023-01-08T09:15:00</Timestamp>
+      <Duration>45</Duration>
+      <Type>Missed</Type>
+    </Call>
+  </Calls>
+
+  <Locations>
+    <Location id="1">
+      <Timestamp>2023-01-05T09:45:00</Timestamp>
+      <Latitude>19.0760</Latitude>
+      <Longitude>72.8777</Longitude>
+      <Source>GPS</Source>
+    </Location>
+    <Location id="2">
+      <Timestamp>2023-01-06T18:30:00</Timestamp>
+      <Latitude>28.7041</Latitude>
+      <Longitude>77.1025</Longitude>
+      <Source>WiFi</Source>
+    </Location>
+  </Locations>
+
+  <Media>
+    <File id="1">
+      <Type>Image</Type>
+      <Path>/media/photos/IMG_1001.jpg</Path>
+      <Timestamp>2023-01-05T11:00:00</Timestamp>
+    </File>
+    <File id="2">
+      <Type>Video</Type>
+      <Path>/media/videos/VID_2001.mp4</Path>
+      <Timestamp>2023-01-10T15:20:00</Timestamp>
+    </File>
+  </Media>
+</UFDR>
